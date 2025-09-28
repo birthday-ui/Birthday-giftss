@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta content="width=device-width, initial-scale=1, user-scalable=1, minimum-scale=1, maximum-scale=5" name="viewport" />
+  <meta content="IE=edge" http-equiv="X-UA-Compatible" />
+  <title>BIRTHDAY GIFT FOR HER</title>
+
+  <!-- Fonts & libs used by both pages -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Antique:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.0.19/dist/sweetalert2.all.min.js"></script>
+  <script src="https://unpkg.com/typeit@8.7.0/dist/index.umd.js"></script>
+
+  <style>
+/* ----------------- Index2.css content (kept as original) ----------------- */
+@import url('https://fonts.googleapis.com/css2?family=Amita:wght@400;700&family=Archivo:ital,wght@0,100..900;1,100..900&family=Bilbo+Swash+Caps&family=Inter:opsz,wght@14..32,500&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Tiro+Devanagari+Marathi:ital@0;1&display=swap');
+:root {
+    --tombol-bg: rgb(20 4 4 / 59%);
+    --tombol-teks: #fff;
+    --tombol-bingkai: #fff;
+    --bingkai: 8px;
+    --bingkai-kiri: 1.3px solid var(--tombol-bingkai);
+    --bingkai-kanan: 1.3px solid var(--tombol-bingkai);
+    --gaya-font: 'Archivo', sans-serif;
+    --gaya-font2: 'Dancing Script', sans-serif;
+}
+body {
+    font-family: "Archivo", sans-serif;
+    height: 100vh;
+    margin:0;
+    padding:0;
+    overflow:hidden;
+}
+@keyframes fanim {0% {background-position: 0% 0%;}25% {background-position: 100% 100%;} 50% {background-position: 0% 100%;} 75% {background-position: 50% 50%;} 100% {background-position: 0% 0%;}}
+#bodyblur {
+    opacity: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, #ffe1e1, #ff217de0), url(./r.jpg);
+    transition: all 1s ease;
+}
+#wallpaper{width:100%;height:100%;transform: scale(2);transition:all 1.3s ease;}
+#beneranblur{position:fixed;top:0;left:0;right:0;bottom:0;-webkit-backdrop-filter:blur(0px); backdrop-filter:blur(0px);transition:all 3s ease;}
+blockquote {
+    position: absolute;
+    opacity: 0;
+    visibility: hidden;
+    margin-top: 100px;
+    background: rgb(0 0 0 / 73%);
+    border-radius: 18px 0 18px 0;
+    box-shadow: rgba(255,255,255, 0.3) 0px 7px 29px 0px;
+    transform: scale(.1);
+    transition: all 1s ease;
+    margin-top: 120px;
+    margin-left: 0;
+    margin-right: 0;
+    color: var(--tombol-teks);
+    text-shadow: 0px 2px 2px rgba(0, 0, 0, .8);
+}
+blockquote{width:400px;text-align:center;line-height:1.3em;padding:20px 25px 20px 25px;}
+blockquote::before{content:attr(data-text);opacity:.7;font-family: sans-serif;position:absolute;left:8px;top:8px;min-width:15px;font-size:16px;text-align:center}
+blockquote::after{content: "";position: absolute;border: 1px solid #fff;border-radius:18px 0 18px 0;top: -8px;bottom: -8px;left: -8px;right: -8px;}
+blockquote p{font-size:16px;font-weight:700;line-height:1.4em;transition:all .5s ease;}
+blockquote > #kalimatb, blockquote > .sty2{font-size:15px;font-weight:400}
+blockquote > #pesan4{margin-top:25px} blockquote > .sty2{line-height:1em;}
+blockquote p:not(#opsL, #kalimat, #kalimatb, .sty2){display:none;}
+blockquote > #opsL{text-align:right;font-size:11px;font-weight:400;line-height:0;margin-top:24px;color:white;opacity:0;transition:all .2s ease;}
+#Tombol{position:relative;opacity:0;margin:0;display:flex;align-items:left;list-style:none;transform: scale(.1);transition:all 1s ease;}
+#Tombol a{cursor:pointer;display:inline-flex;align-items:center; margin:0;margin:12px 0 12px 0;transition:all .2s ease;padding:10px;outline:0;border: 1px solid #fff;border-radius:18px;line-height:15px;background:rgba(0,0,0,.5);color:var(--tombol-teks);font-size:12px;font-weight:700;white-space:nowrap;overflow:hidden;box-shadow: rgba(255,255,255, 0.3) 0px 7px 29px 0px;z-index:1}
+#Content {animation-name: none;animation-duration: 3s;animation-iteration-count: infinite;position: relative;opacity: 0;margin-top: 50px;width: 100%;height: 100vh;transition: all .7s ease;}
+#Content > * {display: flex;align-items: center;text-align: center;justify-content: center;margin-top: 19px;}
+.kumpulanstiker > img{display:none;background: rgba(255, 255, 255, 0.2);box-shadow: 0 4px 30px rgba(255,255,255, 0.3);backdrop-filter: blur(5px);-webkit-backdrop-filter: blur(5px);border: 1px solid rgba(255, 255, 255, 0.3);border-radius: 50%;padding:10px;width:100px;height:100px;margin:20px 0;}
+#fotostiker{opacity:.1;transition:all 1.2s ease;transform: scale(.1);}
+/* other Index2 styles kept */
+.halo{font-size:18px !important;position:relative;margin:15px 0 20px 0}
+.halo.sty2{font-family:var(--gaya-font2);font-size:24px !important;margin-top:20px !important;}
+#ket, .halo {text-shadow: 1px 1px 2px rgb(10 3 3 / 67%);font-size: 1.3rem;letter-spacing: 2px;font-weight: 700;margin-left: 36px;color: #240606;}
+#kadoIn img {display: inline-flex;background: none;width: 317px;height: 280px;margin-bottom: 26px;transition: all .3s ease;}
+#kadoIn img:hover{transform:scale(.9);}
+#kolombaru{position:absolute;opacity:0;display:flex;transform:scale(.1);transition:all 1s ease;align-items:center;text-align:center;justify-content:center;z-index:1;}
+#kolombaru > li{margin:8px;padding:0;list-style-type: none;}
+#kolombaru li{opacity:.8;display:flex;font-size:30px}
+#kolombaru li:hover{opacity:.5;transform: scale(1.15);transition:all .3s ease;}
+.swal2-modal {background: #ffffff;box-shadow: 0 4px 30px rgb(74 74 74 / 57%);backdrop-filter: blur(2px);border: 1px solid rgba(255, 255, 255, 0.3);border-radius: 8px;max-width: 330px;top: -60px;}
+.sembunyi, #pesanditolak > *, #kado2, #kado3{display:none !important}
+
+/* ----------------- Photo/Carousel styles (scoped to #photoPage) ----------------- */
+#photoPage { display: none; width:100vw; height:100vh; background: #ffffff; }
+#photoPage #drag-container, #photoPage #spin-container {
+  position: relative;
+  display: flex;
+  margin: auto;
+  transform-style: preserve-3d;
+  transform: rotateX(-10deg);
+  z-index: 100;
+}
+#photoPage #drag-container img {
+  transform-style: preserve-3d;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 160px;
+  height: 220px;
+  object-fit: cover;
+  border: 6px solid #fff;
+  border-bottom: 30px solid #fff;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+  border-radius: 8px;
+  transition: transform 0.5s;
+}
+#photoPage #drag-container img:hover {
+  transform: scale(1.1) rotateZ(5deg);
+  z-index: 200;
+}
+#photoPage #drag-container p {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%,-50%) rotateX(90deg);
+  color: rgb(0, 195, 255);
+  animation: fadein ease 15s;
+  font-weight: 600;
+  font-size: 4vw;
+  text-align: center;
+}
+@keyframes fadein {
+  from { opacity:0; }
+  to { opacity: 1; }
+}
+#photoPage #ground {
+  width: 900px;
+  height: 900px;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translate(-50%,-50%) rotateX(90deg);
+  background: radial-gradient(circle, #9993, transparent);
+}
+#photoPage #canvas {
+  background-color:transparent;
+  margin: 0;
+  overflow: hidden;
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+/* spin keyframes (used by carousel) */
+@keyframes spin {
+  from { transform: rotateY(0deg); }
+  to { transform: rotateY(360deg); }
+}
+@keyframes spinRevert {
+  from { transform: rotateY(360deg); }
+  to { transform: rotateY(0deg); }
+}
+
+/* responsive */
+@media screen and (max-width: 658px) {
+  #photoPage #drag-container p { font-size: 12vw; }
+  #photoPage #drag-container img { width: 120px; height: 160px; }
+}
+  </style>
+</head>
+<body>
+
+  <!-- =================== INDEX2 (gift UI) =================== -->
+  <div id="giftPage" style="width:100%;height:100vh;">
+    <audio src="./y2mate (mp3cut.net).mp3" id="linkmp3" class="sembunyi"></audio>
+    <div id="bodyblur"><img src="" id="wallpaper" /></div>
+
+    <div id="Content">
+      <div id="kadoIn"><img src="./Valentine-Surprise.png" alt="Open Gift Button" /></div>
+      <p id="ket"><span style="font-style: italic; color: rgb(0,0,0);">Open the gift, cutie:3</span></p>
+      <div class="kumpulanstiker" style="margin-top: 95px;">
+        <img src="https://i.pinimg.com/originals/3c/99/31/3c99312b3e1bf81197f6f95848761b83.gif" id="fotostiker" />
+        <img src="https://feeldreams.github.io/bunga.gif" id="fotostiker1" />
+        <img src="https://feeldreams.github.io/pandacoklat.gif" id="fotostiker2" />
+        <img src="https://i.pinimg.com/originals/ce/eb/2a/ceeb2a2d650058000ff8f6c4106020a4.gif" id="fotostiker3" />
+        <img src="https://feeldreams.github.io/emawh.gif" id="fotostiker4" />
+        <img src="https://feeldreams.github.io/pandacoklat.gif" id="fotostiker5" />
+      </div>
+
+      <p id="halo" class="halo"></p>
+
+      <div>
+        <blockquote id="bq" data-text="💞">
+          <p id="kalimat">Happy Birthday, gorgeous! Today is all about celebrating you.</p>
+          <p id="pesan1">Tap here for your birthday surprise! 🎉</p>
+          <div id="kolombaru">
+            <li id="lv1">🎂</li><li id="lv2">🎁</li><li id="lv3">🥳</li><li id="lv4">💖</li>
+          </div>
+          <p id="pesan2">You shine brighter every year! ✨</p>
+          <p id="pesan3">Do you know what makes today extra special?</p>
+          <p id="pesan4" class="sty2">It’s your birthday!</p>
+          <p id="pesan5" class="sty2">Today, I wish you a year filled with laughter, love, and unforgettable moments.</p>
+          <p id="pesan6" class="sty2">Remember, you deserve every happiness in the world. Celebrate big and enjoy every moment!</p>
+          <p id="opsL">Tap to continue the celebration!</p>
+        </blockquote>
+      </div>
+
+      <div id="Tombol"><a id="By">&#128140; Next</a></div>
+      <div id="pesanditolak"><img id="stikerditolak" src="https://feeldreams.github.io/weee.gif" /><p id="kataditolak">Oops! You can’t skip this birthday magic.</p></div>
+    </div>
+  </div>
+
+  <!-- =================== PHOTO / LOVE PAGE (original index.html content, hidden initially) =================== -->
+  <div id="photoPage" aria-hidden="true">
+    <div id="drag-container">
+      <div id="spin-container">
+        <p>Happy Birthday</p>
+
+        <!-- keep the same image names/ordering as original -->
+        <img src="pic1.jpeg" alt="Uyên Nhi 1">
+        <img src="pic2.jpeg" alt="Uyên Nhi 2">
+        <img src="pic3.jpeg" alt="Uyên Nhi 3">
+        <img src="pic4.jpeg" alt="Uyên Nhi 4">
+        <img src="pic5.jpeg" alt="Uyên Nhi 5">
+      </div>
+      <div id="ground"></div>
+    </div>
+
+    <div id="music-container"></div>
+
+    <!-- Background music for love page -->
+    <audio id="myAudio" playsinline loop>
+      <source src="music/setlove.mp3" type="audio/mpeg">
+      <source src="music/setlove.ogg" type="audio/ogg">
+    </audio>
+
+    <canvas id="canvas"></canvas>
+  </div>
+
+<script>
+/* =================== Index2 original JS (kept with only one small change) =================== */
+/* I preserved the Index2 logic exactly — only 'menuju' redirect is changed to open the embedded love page. */
+
+const body=document.querySelector("body");
+const swalst=Swal.mixin({timer:2300,allowOutsideClick:false,showConfirmButton:false,timerProgressBar:true,imageHeight:90});
+audio=new Audio(""+linkmp3.src);ftganti=0;fungsi=0;fungsiAwal=0;deffotostiker=fotostiker.src;
+Content.style="opacity:1;margin-top:16vh";
+const swals=Swal.mixin({allowOutsideClick:false,cancelButtonColor:"#FF0040",imageHeight:80});
+document.getElementById("kadoIn").onclick=function(){if(fungsiAwal==0){audio.play();fungsiAwal=1;kadoIn.style="transition:all .8s ease;transform:scale(10);opacity:0";wallpaper.style="transform: scale(1.5);";ket.style="display:none";setTimeout(initengahan,300);setTimeout(inipesan,500);}};
+async function inipesan(){var {value:nama}=await swals.fire({title:"What's your beautiful name?",input:"text"});if(nama&&nama.length<11){window.nama=nama;vketikhalo="Happy Birthday, "+nama+"!";mulainama();}else{await Swal.fire({title:"Your name is lovely, but it seems a bit long.",text:"Please enter a shorter name.",icon:"warning"});inipesan();}}
+var tanya="How about we celebrate your birthday in style?";var opstanya="Your choice is:";var tompositif="Absolutely, let’s celebrate! 🎉";var tomnegatif="Maybe another time";
+async function pertanyaan(){var {isConfirmed:prtanya}=await swals.fire({title:nama+", "+tanya,text:""+opstanya,imageUrl:""+fotostiker5.src,showCancelButton:true,confirmButtonText:""+tompositif,cancelButtonText:""+tomnegatif});if(prtanya){pesanwhatsapp="Yes "+nama+", let the birthday magic begin!";menuju();}else{pesanwhatsapp=nama+", don't miss out on the birthday fun!";await swalst.fire({title:""+kataditolak.innerHTML,timer:2000,imageUrl:""+stikerditolak.src});menuju();}}
+function initengahan(){kadoIn.style="display:none";ket.style="display:none";Content.style="opacity:1;margin-top:0";bodyblur.style="opacity:.7";wallpaper.style="transform: scale(1.5)";}
+async function mulainama(){bodyblur.style="opacity:0";wallpaper.style="transform: scale(1)";fotostiker.style="display:inline-flex";setTimeout(ftmuncul,200);setTimeout(kethalo,500);}
+function ftmuncul(){if(ftganti==0){fotostiker.src=deffotostiker;}if(ftganti==1){fotostiker.src=fotostiker1.src;}if(ftganti==2){fotostiker.src=fotostiker2.src;}if(ftganti==3){fotostiker.src=fotostiker3.src;}if(ftganti==4){fotostiker.src=fotostiker4.src;}fotostiker.style="display:inline-flex;opacity:1;transform:scale(1)";}
+function fthilang(){fotostiker.style="display:inline-flex;opacity:1;transition:all .7s ease;transform:scale(.1)";}
+function jjfoto(){fotostiker.style.animation="rto .8s infinite alternate";}
+function bqmuncul(){
+  bq.style = "position:relative;opacity:1;visibility:visible;transform: scale(1)";
+  mulaiketik1();
+  fungsi = 1;
+}
+
+function bqhilang(){wallpaper.style="transform: scale(2)";bodyblur.style="opacity:.3";bq.style="position:relative;transition:all .7s ease;";}
+function kethalo(){new TypeIt("#halo",{strings:[""+vketikhalo],startDelay:50,speed:40,waitUntilVisible:true,afterComplete:function(){halo.innerHTML=vketikhalo;setTimeout(bqmuncul,200);}}).go();}
+function tombol(){wallpaper.style="transform: scale(1)";Tombol.style="opacity:1;transform: scale(1)";fungsi=1;}
+document.getElementById("By").onclick=function(){if(fungsi==1){pertanyaan();}if(fungsi==2){menuju();}}
+async function menuju(){
+  // kept the Swal confirmation exactly as original, but show the embedded photo page
+  await swals.fire('Yay!','And here comes another birthday surprise for you!','success');
+
+  // ***** REPLACEMENT for original window.location: show the embedded love/photo page *****
+  // hide gift page elements:
+  try{
+    document.getElementById("giftPage").style.display = "none";
+  }catch(e){}
+  // show photo page (the old index.html content embedded here)
+  var photoPage = document.getElementById("photoPage");
+  if(photoPage){
+    photoPage.style.display = "block";
+    photoPage.setAttribute("aria-hidden","false");
+  }
+
+  // stop the Index2 background audio if playing
+  try{ document.getElementById("linkmp3").pause(); }catch(e){}
+
+  // start love page audio (user already interacted, so play should be allowed)
+  try{ var a = document.getElementById("myAudio"); if(a && a.play) a.play().catch(()=>{}); }catch(e){}
+
+  // initialize the carousel & canvas (function defined below)
+  try{ initLove(); }catch(e){}
+}
+
+/* Remaining Index2 functions preserved (typing sequences, options, lv clicks, etc.) */
+
+vketik1=kalimat.innerHTML;kalimat.innerHTML="";
+function mulaiketik1(){new TypeIt("#kalimat",{strings:[""+vketik1],startDelay:400,speed:20,cursor:false,deleteSpeed:20,breakLines:false,waitUntilVisible:true,lifelike:true,afterComplete:function(){aktiopsL();}}).go();}
+opsLclick=0;opsLcheck=0;defopsL=opsL.innerHTML;
+document.getElementById("bq").onclick=function(){if(opsLclick==1){if(opsLcheck==1){setTimeout(aktipesan1,400);}if(opsLcheck==2){mulaiketik3();}if(opsLcheck==3){mulaiketik4();}if(opsLcheck==4){mulaiketik5();}if(opsLcheck==5){kethalo2();}otomatis();opsL.style.opacity="0";opsLclick=0;}}
+function aktiopsL(){opsL.innerHTML=defopsL;opsL.style.opacity=".8";opsLclick=1
+opsLcheck+=1;}
+function gantiopsL(){opsL.innerHTML="[ Tap one of the birthday icons! ]";opsL.style.opacity=".8";}
+function otomatis(){kalimat.style="opacity:0";setTimeout(otolanj,400);}
+function otolanj(){kalimat.style="opacity:1";}
+function aktipesan1(){kalimat.innerHTML=pesan1.innerHTML;kolombaru.style="position:relative;opacity:1;transform:scale(1)";}
+vketik2=pesan2.innerHTML;vketik3=pesan3.innerHTML;
+function aktipesan2(){wallpaper.style="transform: scale(1.5)";kolombaru.style="";kalimat.innerHTML="";new TypeIt("#kalimat",{strings:[""+vketik2,""+vketik3],startDelay:20,speed:30,cursor:true,deleteSpeed:30,breakLines:false,waitUntilVisible:true,lifelike:true,afterComplete:function(){kalimat.innerHTML=vketik3;setTimeout(aktipesan4,700);}}).go();}
+vketik4=pesan4.innerHTML;pesan4.innerHTML="";
+function aktipesan4(){wallpaper.style="transform: scale(1)";fthilang();ftganti=2;setTimeout(ftmuncul,300);new TypeIt("#pesan4",{strings:[""+vketik4],startDelay:1,speed:52,cursor:true,waitUntilVisible:true,lifelike:true,afterComplete:function(){pesan4.innerHTML=vketik4;setTimeout(aktipesan5,700);}}).go();}
+vketik5=pesan5.innerHTML;pesan5.innerHTML="";
+function aktipesan5(){wallpaper.style="transform: scale(1.5)";fthilang();ftganti=3;setTimeout(ftmuncul,300);new TypeIt("#pesan5",{strings:[""+vketik5],startDelay:1,speed:52,cursor:true,waitUntilVisible:true,lifelike:true,afterComplete:function(){pesan5.innerHTML=vketik5+" 😊";setTimeout(aktipesan6,700);}}).go();}
+vketik6=pesan6.innerHTML;pesan6.innerHTML="";
+function aktipesan6(){wallpaper.style="transform: scale(1)";fthilang();ftganti=4;setTimeout(ftmuncul,300);new TypeIt("#pesan6",{strings:[""+vketik6],startDelay:1,speed:52,cursor:true,waitUntilVisible:true,lifelike:true,afterComplete:function(){pesan6.innerHTML=vketik6;setTimeout(tombol,400);}}).go();}
+var slov=0;
+document.getElementById("lv1").onclick=function(){lv1.style="opacity:0";slov+=1;this.onclick=null;checkslov();}
+document.getElementById("lv2").onclick=function(){lv2.style="opacity:0";slov+=1;this.onclick=null;checkslov();}
+document.getElementById("lv3").onclick=function(){lv3.style="opacity:0";slov+=1;this.onclick=null;checkslov();}
+document.getElementById("lv4").onclick=function(){lv4.style="opacity:0";slov+=1;this.onclick=null;checkslov();}
+function checkslov(){if(slov==4){kolombaru.style="position:relative;transform:scale(1)";fthilang();ftganti=1;setTimeout(ftmuncul,300);otomatis();setTimeout(aktipesan2,400);}}
+
+/* =================== Love page (carousel + canvas) JS =================== */
+/* initLove() contains the original spin code from index.html and a small canvas animation for fireworks/hearts.
+   I wrapped it in a function so it only runs when the user finishes the gift flow. */
+
+function initLove(){
+  // --- Carousel/spin setup (kept very close to original index.html script) ---
+  var radius = 280; 
+  var autoRotate = true; 
+  var rotateSpeed = -60; 
+  var imgWidth = 160; 
+  var imgHeight = 220; 
+
+  var odrag = document.getElementById('drag-container');
+  var ospin = document.getElementById('spin-container');
+  var aImg = ospin.getElementsByTagName('img');
+  var aEle = [...aImg]; 
+
+  ospin.style.width = imgWidth + "px";
+  ospin.style.height = imgHeight + "px";
+
+  var ground = document.getElementById('ground');
+  if(ground){ ground.style.width = radius * 3 + "px"; ground.style.height = radius * 3 + "px"; }
+
+  function init(delayTime) {
+    for (var i = 0; i < aEle.length; i++) {
+      aEle[i].style.transform = "rotateY(" + (i * (360 / aEle.length)) + "deg) translateZ(" + radius + "px)";
+      aEle[i].style.transition = "transform 1s";
+      aEle[i].style.transitionDelay = delayTime || (aEle.length - i) / 4 + "s";
+    }
+  }
+
+  function applyTranform(obj) {
+    if(tY > 180) tY = 180;
+    if(tY < 0) tY = 0;
+    obj.style.transform = "rotateX(" + (-tY) + "deg) rotateY(" + (tX) + "deg)";
+  }
+
+  function playSpin(yes) {
+    ospin.style.animationPlayState = (yes?'running':'paused');
+  }
+
+  var sX, sY, nX, nY, desX = 0,
+      desY = 0,
+      tX = 0,
+      tY = 10;
+
+  init(1);
+
+  if (autoRotate) {
+    var animationName = (rotateSpeed > 0 ? 'spin' : 'spinRevert');
+    ospin.style.animation = `${animationName} ${Math.abs(rotateSpeed)}s infinite linear`;
+  }
+
+  document.onpointerdown = function (e) {
+    clearInterval(odrag.timer);
+    e = e || window.event;
+    var sX = e.clientX, sY = e.clientY;
+
+    this.onpointermove = function (e) {
+      e = e || window.event;
+      var nX = e.clientX, nY = e.clientY;
+      desX = nX - sX;
+      desY = nY - sY;
+      tX += desX * 0.1;
+      tY += desY * 0.1;
+      applyTranform(odrag);
+      sX = nX;
+      sY = nY;
+    };
+
+    this.onpointerup = function () {
+      odrag.timer = setInterval(function () {
+        desX *= 0.95;
+        desY *= 0.95;
+        tX += desX * 0.1;
+        tY += desY * 0.1;
+        applyTranform(odrag);
+        playSpin(false);
+        if (Math.abs(desX) < 0.5 && Math.abs(desY) < 0.5) {
+          clearInterval(odrag.timer);
+          playSpin(true);
+        }
+      }, 17);
+      this.onpointermove = this.onpointerup = null;
+    };
+    return false;
+  };
+
+  document.onmousewheel = function(e) {
+    e = e || window.event;
+    var d = e.wheelDelta / 20 || -e.detail;
+    radius += d;
+    if(radius < 50) radius = 50;
+    init(1);
+  };
+
+  // --- Small canvas fireworks/hearts animation (lightweight replacement for missing main.js) ---
+  var canvas = document.getElementById('canvas');
+  if(!canvas) return;
+  var ctx = canvas.getContext('2d');
+  function resizeCanvas(){ canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+  resizeCanvas();
+  window.addEventListener('resize', resizeCanvas);
+
+  // simple particles
+  var particles = [];
+  function spawn(x,y){
+    for(var i=0;i<24;i++){
+      particles.push({
+        x:x, y:y,
+        vx:(Math.random()-0.5)*6,
+        vy:(Math.random()-0.8)*6,
+        alpha:1,
+        size: 2 + Math.random()*3,
+        hue: Math.floor(330 + Math.random()*40)
+      });
+    }
+  }
+  // spawn a few at center
+  spawn(window.innerWidth/2, window.innerHeight/2 - 50);
+
+  function updateParticles(){
+    for(var i=particles.length-1;i>=0;i--){
+      var p = particles[i];
+      p.vy += 0.06;
+      p.x += p.vx;
+      p.y += p.vy;
+      p.alpha -= 0.01;
+      if(p.alpha <= 0) particles.splice(i,1);
+    }
+    if(particles.length < 60 && Math.random() < 0.02){
+      spawn(Math.random()*canvas.width, Math.random()*canvas.height*0.6);
+    }
+  }
+
+  function drawParticles(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    for(var i=0;i<particles.length;i++){
+      var p = particles[i];
+      ctx.globalAlpha = Math.max(0,p.alpha);
+      ctx.beginPath();
+      ctx.fillStyle = "hsl("+p.hue+", 90%, 60%)";
+      ctx.arc(p.x, p.y, p.size, 0, Math.PI*2);
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  function loop(){
+    updateParticles();
+    drawParticles();
+    requestAnimationFrame(loop);
+  }
+  loop();
+
+  // interaction: spawn where user clicks/taps
+  document.getElementById('photoPage').addEventListener('pointerdown', function(e){
+    var rect = canvas.getBoundingClientRect();
+    spawn(e.clientX - rect.left, e.clientY - rect.top);
+  });
+}
+
+/* end initLove */
+</script>
+</body>
+</html>
